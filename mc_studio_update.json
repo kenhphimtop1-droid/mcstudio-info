@@ -3,6 +3,8 @@
   "min_version": "1.0.2",
   "download_url": "https://pub-05dffe951f01423c96e781e115202058.r2.dev/mc-studio/MCStudio_Setup_1.0.2.exe",
   "note": "Bản cập nhật ngày 25-11-2026",
-  "revoked_machines": [],
-  "sig": "9ClFItaR80pfIITbAXAJRLxyZEpHJAPyWSExOGmfhqZogYkqQE4dXEkEPSol0cPq/bOcMg/BpHQmxJQN06tSAg=="
+  "revoked_machines": [
+    "A0A1-826E-338F-E833"
+  ],
+  "sig": "t+RVVyTxFgAxPqs1jAE0bCde+n1VagXg/9cfwc1HJb+TbsJ7iBvbtwfNZ2J+s1cn5piCYXmuVFy67XCzynpWAg=="
 }
